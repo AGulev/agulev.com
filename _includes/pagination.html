@@ -1,4 +1,4 @@
-<nav class="pagination" role="pagination">
+<nav class="pagination" aria-label="Blog navigation">
   <div class="pagination-row">
     <div class="pagination-left">
       <details class="language-switcher">
@@ -29,15 +29,15 @@
         {% if paginator.previous_page %}
           {% if paginator.previous_page == 1 %}
             {% if locale != '' %}
-              <a class="newer-posts" href="{{ site.baseurl }}/{{ locale }}/">←</a>
+              <a class="newer-posts" aria-label="Newer posts" href="{{ site.baseurl }}/{{ locale }}/">←</a>
             {% else %}
-              <a class="newer-posts" href="{{ site.baseurl }}/">←</a>
+              <a class="newer-posts" aria-label="Newer posts" href="{{ site.baseurl }}/">←</a>
             {% endif %}
           {% else %}
             {% if locale != '' %}
-              <a class="newer-posts" href="{{ site.baseurl }}/{{ locale }}/page/{{ paginator.previous_page }}/">←</a>
+              <a class="newer-posts" aria-label="Newer posts" href="{{ site.baseurl }}/{{ locale }}/page/{{ paginator.previous_page }}/">←</a>
             {% else %}
-              <a class="newer-posts" href="{{ site.baseurl }}/page/{{ paginator.previous_page }}/">←</a>
+              <a class="newer-posts" aria-label="Newer posts" href="{{ site.baseurl }}/page/{{ paginator.previous_page }}/">←</a>
             {% endif %}
           {% endif %}
         {% endif %}
@@ -50,9 +50,9 @@
       <span class="pagination-arrow-placeholder">
         {% if paginator.next_page %}
           {% if locale != '' %}
-            <a class="older-posts" href="{{ site.baseurl }}/{{ locale }}/page/{{ paginator.next_page }}/">→</a>
+            <a class="older-posts" aria-label="Older posts" href="{{ site.baseurl }}/{{ locale }}/page/{{ paginator.next_page }}/">→</a>
           {% else %}
-            <a class="older-posts" href="{{ site.baseurl }}/page/{{ paginator.next_page }}/">→</a>
+            <a class="older-posts" aria-label="Older posts" href="{{ site.baseurl }}/page/{{ paginator.next_page }}/">→</a>
           {% endif %}
         {% endif %}
       </span>

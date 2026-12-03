@@ -1,3 +1,9 @@
+---
+layout: null
+---
+@import 'lato';
+{% include icomoon.css %}
+
 /*! normalize.css v7.0.0 | MIT License | github.com/necolas/normalize.css */
 /* Document
    ========================================================================== */
@@ -1237,8 +1243,14 @@ footer .copyright {
 .post .post-thumbnail img {
   max-width: 100%;
   max-height: 100%;
+  width: auto;
+  height: auto;
   object-fit: contain;
   object-position: center;
+}
+
+.post .post-thumbnail picture {
+  display: contents;
 }
 
 .post .post-content {
@@ -1253,7 +1265,7 @@ footer .copyright {
 
 .post .post-content .post-date small {
   font-size: 11px;
-  color: #888;
+  color: #666;
   font-style: italic;
   display: block;
   margin-top: 2px;
@@ -1268,12 +1280,12 @@ footer .copyright {
 
 .post .post-content .post-date {
   font-size: 12px;
-  color: #999;
+  color: #666;
 }
 
 .post .post-content .post-update {
   font-size: 11px;
-  color: #888;
+  color: #666;
   font-style: italic;
 }
 

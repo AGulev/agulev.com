@@ -6,7 +6,17 @@ layout: default
   <header>
     <div class="about">
       <div class="cover-author-image">
-        <a href="{{site.baseurl}}/"><img src="{{site.baseurl}}/assets/img/{% if site.author-img %}{{site.author-img}}{% endif %}" alt="{{site.author}}"></a>
+        <a href="{{ '/' | relative_url }}">
+          {% assign portrait = site.author-img | prepend: '/assets/img/' %}
+          {% if site.author-img == 'agulev.jpg' %}
+            <picture>
+              <source type="image/webp" srcset="{{ '/assets/img/agulev-100.webp' | relative_url }} 1x, {{ '/assets/img/agulev-200.webp' | relative_url }} 2x, {{ '/assets/img/agulev-300.webp' | relative_url }} 3x">
+              <img src="{{ portrait | relative_url }}" alt="{{ site.author | escape }}" width="100" height="100">
+            </picture>
+          {% else %}
+            <img src="{{ portrait | relative_url }}" alt="{{ site.author | escape }}" width="100" height="100">
+          {% endif %}
+        </a>
       </div>
       <div class="author-name">{{site.author}}</div>
       <p>{{site.about-author}}</p>
@@ -14,31 +24,31 @@ layout: default
   </header> <!-- End Header -->
   <footer>
     <section class="contact">
-      <h3 class="contact-title"></h3>
+      <div class="contact-title" aria-hidden="true"></div>
       <ul>
         {% if site.social-twitter %}
-          <li><a href="https://x.com/{{ site.social-twitter }}" target="_blank"><i class="icon-x" aria-hidden="true"></i></a></li>
+          <li><a href="https://x.com/{{ site.social-twitter }}" target="_blank" aria-label="X"><i class="icon-x" aria-hidden="true"></i></a></li>
         {% endif %}
 
         {% if site.social-mastodon %}
-          <li class="mastodon"><a href="{{site.social-mastodon}}" target="_blank"><i class="icon-mastodon"></i></a></li>
+          <li class="mastodon"><a href="{{site.social-mastodon}}" target="_blank" aria-label="Mastodon"><i class="icon-mastodon" aria-hidden="true"></i></a></li>
         {% endif %}
         {% if site.social-bluesky %}
-          <li class="bluesky"><a href="{{site.social-bluesky}}" target="_blank"><i class="icon-cloud"></i></a></li>
+          <li class="bluesky"><a href="{{site.social-bluesky}}" target="_blank" aria-label="Bluesky"><i class="icon-cloud" aria-hidden="true"></i></a></li>
         {% endif %}
         {% if site.social-github %}
-          <li class="github"><a href="https://github.com/{{site.social-github}}" target="_blank"><i class="icon-github"></i></a></li>
+          <li class="github"><a href="https://github.com/{{site.social-github}}" target="_blank" aria-label="GitHub"><i class="icon-github" aria-hidden="true"></i></a></li>
         {% else %}
-          <li class="github"><a href="https://github.com/" target="_blank"><i class="icon-github" aria-hidden="true"></i></a></li>
+          <li class="github"><a href="https://github.com/" target="_blank" aria-label="GitHub"><i class="icon-github" aria-hidden="true"></i></a></li>
         {% endif %}
         {% if site.social-telegram %}
-          <li class="telegram"><a href="https://t.me/{{site.social-telegram}}" target="_blank"><i class="icon-telegram"></i></a></li>
+          <li class="telegram"><a href="https://t.me/{{site.social-telegram}}" target="_blank" aria-label="Telegram"><i class="icon-telegram" aria-hidden="true"></i></a></li>
         {% endif %}
         {% if site.social-linkedin %}
-          <li class="linkedin"><a href="https://in.linkedin.com/in/{{site.social-linkedin}}" target="_blank"><i class="icon-linkedin"></i></a></li>
+          <li class="linkedin"><a href="https://in.linkedin.com/in/{{site.social-linkedin}}" target="_blank" aria-label="LinkedIn"><i class="icon-linkedin" aria-hidden="true"></i></a></li>
         {% endif %}
         {% if site.social-email %}
-          <li class="email"><a href="mailto:{{site.social-email}}"><i class="icon-mail"></i></a></li>
+          <li class="email"><a href="mailto:{{site.social-email}}" aria-label="Email"><i class="icon-mail" aria-hidden="true"></i></a></li>
         {% endif %}
       </ul>
     </section> <!-- End Section Contact -->
@@ -47,6 +57,6 @@ layout: default
     </div>
   </footer> <!-- End Footer -->
 </aside> <!-- End Sidebar -->
-<div class="content-box clearfix">
+<main class="content-box clearfix">
   {{ content }}
-</div>
+</main>

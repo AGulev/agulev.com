@@ -4,7 +4,7 @@ title: "Archive"
 permalink: /archive/
 ---
 
-<nav class="pagination" role="pagination">
+<nav class="pagination" aria-label="Blog navigation">
   <div class="pagination-row">
     <div class="pagination-left">
       <details class="language-switcher">

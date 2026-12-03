@@ -1,0 +1,35 @@
+"/wp-content/uploads/2015/03/7.jpg": {width: 668, height: 420, webp: true}
+"/wp-content/uploads/2015/03/b08c92ec.jpg": {width: 520, height: 404, webp: true}
+"/wp-content/uploads/2015/04/features-meshes.png": {width: 275, height: 180, webp: true}
+"/wp-content/uploads/2015/11/abfef193e4924eda800a520d470d9e58-300x171.png": {width: 300, height: 171, webp: true}
+"/wp-content/uploads/2016/05/logo-text-below-2x-1-300x257.png": {width: 300, height: 257, webp: true}
+"/wp-content/uploads/2016/06/2016-06-27_23-19-45-150x150.png": {width: 150, height: 150, webp: true}
+"/wp-content/uploads/2016/06/tVjr_gKa_Cs-150x150.jpg": {width: 150, height: 150, webp: true}
+"/wp-content/uploads/2016/08/facebook-share-1024x538.jpg": {width: 1024, height: 538, webp: true}
+"/wp-content/uploads/2016/09/tt-300x300.png": {width: 300, height: 300, webp: true}
+"/wp-content/uploads/2017/01/a_8612e4c0.jpg": {width: 200, height: 209, webp: true}
+"/wp-content/uploads/2017/05/devgamm_2017_defold-1-300x179.jpg": {width: 300, height: 179, webp: true}
+"/wp-content/uploads/2017/07/Cool-300x300.png": {width: 300, height: 300, webp: true}
+"/wp-content/uploads/2017/08/ccs-208401-0-75174000-1363382404.png": {width: 249, height: 108}
+"/wp-content/uploads/2018/02/2018-02-03_21-03-59-1-1024x924.jpg": {width: 1024, height: 924, webp: true}
+"/wp-content/uploads/2018/03/businesssize-300x200.jpg": {width: 300, height: 200, webp: true}
+"/wp-content/uploads/2019/03/preview-300x282.jpg": {width: 300, height: 282, webp: true}
+"/wp-content/uploads/2021/08/def-1024x411-1.png": {width: 1024, height: 411, webp: true}
+"/wp-content/uploads/2021/08/dl-1-1024x411-2.jpg":
+  width: 1024
+  height: 411
+  srcset:
+    300: /wp-content/uploads/2021/08/dl-1-1024x411-2-300x120.jpg.webp
+    480: /wp-content/uploads/2021/08/dl-1-1024x411-2-480w.webp
+    640: /wp-content/uploads/2021/08/dl-1-1024x411-2-640x257.jpg.webp
+    768: /wp-content/uploads/2021/08/dl-1-1024x411-2-768x308.jpg.webp
+  sizes: "(max-width: 480px) 15rem, (max-width: 992px) 20rem, 27.5rem"
+"/wp-content/uploads/2021/08/social.jpg-1024x411.png": {width: 1024, height: 411, webp: true}
+"/wp-content/video-previews/3-prichini-ispolzovat-defold-gomel-gamedev-talks-2019.jpg": {width: 626, height: 339}
+"/wp-content/video-previews/agulev-king-office-defold-game-engine.jpg": {width: 640, height: 360}
+"/wp-content/video-previews/aleksej-gulev-oleg-pridyuk-dvigatel-defold-oleg-chumakov-kak-delayut-igry.jpg": {width: 640, height: 360}
+"/wp-content/video-previews/aleksej-gulev-pochemu-defold-besplatnyj-pilim-trem-podkast.jpg": {width: 640, height: 360}
+"/wp-content/video-previews/bring-me-cakes-doklad-devgamm-minsk-2017.jpg": {width: 640, height: 396}
+"/wp-content/video-previews/bring-me-cakes-doklad-games-gathering-2017.jpg": {width: 640, height: 334}
+"/wp-content/video-previews/defold-doklad-devgamm-moscow-2017.jpg": {width: 640, height: 396}
+"/wp-content/video-previews/zachem-delat-igry-na-defold-pilim-trem-podkast.jpg": {width: 640, height: 348}
