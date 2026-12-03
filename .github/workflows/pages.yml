@@ -54,6 +54,7 @@ jobs:
             ^https://linkedin.com/.*
             ^https://in.linkedin.com/.*
             ^https://forum.defold.com/.*
+            ^https://stackoverflow\.com/questions/45188401/trying-to-add-stickers-to-existing-ipa$
             ^https://www.reddit.com
             ^https://reddit.com
       - uses: actions/upload-pages-artifact@v3

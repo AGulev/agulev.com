@@ -50,7 +50,7 @@ image: '/wp-content/uploads/2018/03/businesssize-300x200.jpg'
 
 - Exclude Physics 2D — удаление Box2D физики;
 - Exclude Physics 3D — эта опция отключает Bullet Physics Library;
-- Exclude Record — удаление встроенной [функции записи видео](https://defold.com/ref/sys/#start_record);
+- Exclude Record — удаление встроенной [функции записи видео](https://defold.com/manuals/recording/);
 - Exclude Profiler — удаление встроенного профайлера;
 - Exclude Facebook — удаление Facebook SDK;
 - Exclude Gameroom — удаление Facebook Gameroom;
