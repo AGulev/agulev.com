@@ -9,22 +9,11 @@
   <link rel="alternate" type="application/atom+xml" href="{{ site.baseurl }}/feed-en.xml" title="{{ site.title }} feed (EN)">
   <link rel="alternate" type="application/atom+xml" href="{{ site.baseurl }}/feed-ru.xml" title="{{ site.title }} feed (RU)">
 
-  {% comment %} Noindex rules for thin pages & pagination {% endcomment %}
-  {% if page.noindex %}
+  {% if page.noindex or page.pagination_info.curr_page > 1 %}
     <meta name="robots" content="noindex,follow">
+  {% else %}
+    {% include hreflang.html %}
   {% endif %}
-  {% if paginator and paginator.page and paginator.page > 1 %}
-    <meta name="robots" content="noindex,follow">
-  {% endif %}
-  {% if page.layout == 'autopage_tags' or page.layout == 'autopage_category' %}
-    <meta name="robots" content="noindex,follow">
-  {% endif %}
-  {% if page.url contains '/tags/' %}
-    <meta name="robots" content="noindex,follow">
-  {% endif %}
-
-  {% comment %} Hreflang alternates (posts + optional explicit mapping) {% endcomment %}
-  {% include hreflang.html %}
 
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">

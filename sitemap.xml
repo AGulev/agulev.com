@@ -1,0 +1,34 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  {%- assign entries = site.html_pages -%}
+  {%- assign collections = site.collections | where_exp: 'collection', 'collection.output != false' -%}
+  {%- for collection in collections -%}
+    {%- assign entries = entries | concat: collection.docs -%}
+  {%- endfor -%}
+  {%- for entry in entries -%}
+    {%- if entry.sitemap == false or entry.noindex or entry.pagination_info.curr_page > 1 -%}
+      {%- continue -%}
+    {%- endif -%}
+    <url>
+      <loc>{{ entry.url | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
+      {%- assign last_modified = entry.last_modified_at | default: entry.date -%}
+      {% if last_modified %}<lastmod>{{ last_modified | date_to_xmlschema }}</lastmod>{% endif %}
+    </url>
+  {%- endfor -%}
+  {%- assign sitemap_extensions = '.htm,.html,.xhtml,.pdf' | split: ',' -%}
+  {%- for file in site.static_files -%}
+    {%- unless sitemap_extensions contains file.extname -%}
+      {%- continue -%}
+    {%- endunless -%}
+    {%- if file.sitemap == false or file.name == '404.html' -%}
+      {%- continue -%}
+    {%- endif -%}
+    <url>
+      <loc>{{ file.path | replace: '/index.html', '/' | absolute_url | xml_escape }}</loc>
+      <lastmod>{{ file.modified_time | date_to_xmlschema }}</lastmod>
+    </url>
+  {%- endfor -%}
+</urlset>
